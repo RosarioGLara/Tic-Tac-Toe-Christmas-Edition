@@ -1,0 +1,157 @@
+
+/* General page styling */
+body {
+    background-color: #f5eee5;
+    color: #9b2929;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Character selection layout */
+.character-selection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin: 30px 0;
+}
+
+/* Character images */
+.character-icon {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    cursor: pointer;
+
+    border: 3px solid transparent;
+    border-radius: 15px;
+
+    transition: transform 0.2s ease, border-color 0.2s ease,
+                background-color 0.2s ease;
+}
+
+/* Hover animation */
+.character-icon:hover {
+    animation: jump 0.5s ease;
+}
+
+/* Jump animation */
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+    }
+
+    30% {
+        transform: translateY(-25px);
+    }
+
+    50% {
+        transform: translateY(0);
+    }
+
+    70% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Click effect */
+.character-icon:active {
+    transform: scale(1.1);
+}
+
+/* Selected character */
+.character-icon.selected {
+    border-color: #c62828;
+    background-color: #fff4e6;
+}
+
+/* Start Game button */
+#start-game {
+    background-color: #9b2929;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#start-game:hover {
+    background-color: #751d1d;
+    transform: scale(1.05);
+}
+
+/* Game screen - hidden initially */
+#game-screen {
+    display: none;
+}
+
+
+/* Game screen */
+#game-screen {
+    display: none;
+    padding: 20px;
+}
+
+/* Tic-Tac-Toe board */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-template-rows: repeat(3, 110px);
+    gap: 10px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Individual cells */
+.cell {
+    background-color: #fffaf2;
+    border: 3px solid #9b2929;
+    border-radius: 15px;
+    font-size: 60px;
+    font-weight: bold;
+    color: #9b2929;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.cell:hover {
+    background-color: #f8dfd4;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(155, 41, 41, 0.2);
+}
+
+/* Click effect */
+.cell:active {
+    transform: scale(0.95);
+}
+
+/* Restart button */
+#restart-game {
+    background-color: #286344;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#restart-game:hover {
+    background-color: #19452f;
+}
+
+.game-piece {
+    width: 75%;
+    height: 75%;
+    object-fit: contain;
+}

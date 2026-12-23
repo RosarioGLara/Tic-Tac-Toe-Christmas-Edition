@@ -1,0 +1,17 @@
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Electron build files
+dist/
+out/
