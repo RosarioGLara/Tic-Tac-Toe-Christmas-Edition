@@ -135,5 +135,6 @@ This project gave me the opportunity to explore:
 ---
 
 **Made with ♡ and a little Christmas magic.** 🎅
+
 <img width="365" height="462" alt="image" src="https://github.com/user-attachments/assets/f0567214-e602-41f1-83e7-09b78d957e47" />
 
